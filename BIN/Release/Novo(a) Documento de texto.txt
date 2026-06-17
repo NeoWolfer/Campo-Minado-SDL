@@ -1,0 +1,15 @@
+Buggggggg, denovo.. a MSG não aparece.....
+Estou tendo que enviar 2x pra aparecer....
+=====================================
+
+Jonatas, caramba vc é muito exigente =), mas acho que consegui corrigir o bug que você citou, fui dificil pra entender esse bug, na verdade num foi um bug em si, eu simplismente não tinha implementado isso mesmo...
+
+não sou tão viciado assim em Campo Minado, até semana passada eu nem sabia que apertando o botão direito e esquerdo do mouse liberava as casas =)
+
+Algumas imagens pro pessoal que ainda não baixo ver como ele esta...
+[img]http://img153.imageshack.us/img153/114/c01xw6.jpg[/img] [img]http://img232.imageshack.us/img232/5089/c02ij5.jpg[/img]
+[img]http://img340.imageshack.us/img340/4568/c03sg6.jpg[/img]
+
+Link:
+[url]http://www.4shared.com/file/82601486/5dd68b70/Campo_Minado_VFinal_R3.html
+[/url]

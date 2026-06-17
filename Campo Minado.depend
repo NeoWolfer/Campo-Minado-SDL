@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1232146160 source:g:\c++\projetos\campo minado\campo minado.cpp
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio2.h>
+	<time.h>
+
